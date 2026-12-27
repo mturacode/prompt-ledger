@@ -1,0 +1,26 @@
+{
+  "name": "prompt-ledger",
+  "version": "0.1.0",
+  "description": "Finds the prompts you keep typing and turns them into commands for Claude Code and Codex.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/prompt-ledger",
+  "repository": "https://github.com/mturacode/prompt-ledger",
+  "license": "MIT",
+  "keywords": [
+    "prompts",
+    "history",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "prompt-ledger",
+    "shortDescription": "Finds the prompts you keep typing and turns them into commands for Claude Code a",
+    "longDescription": "Finds the prompts you keep typing and turns them into commands for Claude Code and Codex. Works on your own machine.",
+    "developerName": "Turac",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/mturacode/prompt-ledger"
+  }
+}

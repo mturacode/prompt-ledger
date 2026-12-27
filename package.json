@@ -1,0 +1,35 @@
+{
+  "name": "prompt-ledger",
+  "version": "0.1.0",
+  "description": "Finds the prompts you keep typing and turns them into commands for Claude Code and Codex.",
+  "type": "module",
+  "bin": {
+    "prompt-ledger": "bin/prompt-ledger.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "claude-code-plugin",
+    "prompts",
+    "history",
+    "productivity"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/prompt-ledger.git"
+  },
+  "license": "MIT"
+}

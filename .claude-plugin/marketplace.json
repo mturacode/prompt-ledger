@@ -1,0 +1,15 @@
+{
+  "name": "prompt-ledger",
+  "description": "Finds the prompts you keep typing and turns them into commands for Claude Code and Codex.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "prompt-ledger",
+      "source": "./",
+      "description": "Finds the prompts you keep typing and turns them into commands for Claude Code and Codex."
+    }
+  ]
+}
